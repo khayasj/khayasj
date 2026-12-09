@@ -18,7 +18,8 @@ I build reporting and automation workflows that help finance and operations team
 ## Tools
 
 * **Analytics and reporting:** Power BI, DAX, Power Query, Dimensional data modelling, Microsoft Excel 
-* **Data and programming:** Python, Pandas, SQL (joins, GROUP BY, subqueries, CTEs), Windows batch scripts, Git. Academic project use: PySpark, scikit-learn, PyTorch, TensorFlow/Keras
+* **Data and programming:** Python, Pandas, SQL (joins, GROUP BY, subqueries, CTEs), Windows batch scripts, Git
+* **Academic project use:** PySpark, scikit-learn, PyTorch, TensorFlow/Keras
 * **Systems and automation:** SAP S/4HANA report exports, Power Automate, DMS, FOMS
 
 [LinkedIn](https://www.linkedin.com/in/shinttaung/) · [GitHub](https://github.com/khayasj) · [Gmail](mailto:sthanttaung@gmail.com)
